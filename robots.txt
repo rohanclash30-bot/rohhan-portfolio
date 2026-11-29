@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-USERNAME.github.io/rohhan-portfolio/sitemap.xml
+Sitemap: https://rohanclash30-bot.github.io/rohhan-portfolio/sitemap.xml
