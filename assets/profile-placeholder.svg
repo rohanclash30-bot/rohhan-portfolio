@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" role="img" aria-labelledby="title desc">
+  <title id="title">Rohhan Wilbur Callejo profile placeholder</title>
+  <desc id="desc">A simple neutral illustrated profile placeholder</desc>
+  <rect width="560" height="640" rx="34" fill="#eaf1ff"/>
+  <circle cx="280" cy="230" r="112" fill="#cbdafd"/>
+  <circle cx="280" cy="214" r="78" fill="#f3f6fa"/>
+  <path d="M202 214c8-66 37-100 78-100 48 0 82 42 80 104-18-22-41-40-78-40-38 0-61 16-80 36z" fill="#243449"/>
+  <circle cx="280" cy="230" r="58" fill="#f7fafc"/>
+  <path d="M110 640c8-178 74-264 170-264s162 86 170 264H110z" fill="#b8cdf9"/>
+  <path d="M220 376c18 31 102 31 120 0l24 264H196l24-264z" fill="#91b2f6"/>
+  <path d="M250 364c7 14 53 14 60 0v48c-15 18-45 18-60 0v-48z" fill="#f1f4f7"/>
+  <circle cx="258" cy="232" r="4" fill="#536172"/><circle cx="302" cy="232" r="4" fill="#536172"/>
+  <path d="M263 267c10 8 24 8 34 0" fill="none" stroke="#536172" stroke-width="4" stroke-linecap="round"/>
+  <path d="M42 100h88M42 124h54M430 94h88M462 118h56" stroke="#c7d6ef" stroke-width="8" stroke-linecap="round"/>
+</svg>
