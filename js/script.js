@@ -96,6 +96,7 @@ const projectModal = document.querySelector('#project-modal');
 const modalTitle = document.querySelector('#modal-title');
 const modalDescription = document.querySelector('#modal-description');
 const modalList = document.querySelector('#modal-list');
+const modalPreview = document.querySelector('#project-preview');
 
 const projectDetails = {
   'project-tour': {
@@ -122,6 +123,26 @@ const projectDetails = {
     title: 'Dengue Watch Antique',
     description: 'A system project developed to present dengue-related monitoring information through an organized, user-friendly walkthrough of the platform and its core features.',
     goals: ['Demonstrate the system interface and primary user workflow', 'Explain how the platform organizes dengue monitoring information', 'Present the project clearly to academic evaluators and visitors']
+  },
+  'project-swiftguard': {
+    title: 'SWIFTGUARD – Emergency Response System',
+    description: 'A Figma-designed HCI 102 mobile prototype focused on quick, accessible emergency assistance. The concept prioritizes simple one-tap navigation and clear choices for requesting police or ambulance support.',
+    goals: ['Present police and ambulance requests through a clear, accessible interface', 'Create one-tap emergency actions with confirmation and status feedback', 'Design the prototype around speed, readability, and minimal decision-making']
+  },
+  'project-triligtas': {
+    title: 'TRILIGTAS – QR-Based Tricycle Safety and Monitoring',
+    description: 'An academic concept for QR-based tricycle identification and passenger safety monitoring. Registered tricycles contain driver details, while reports can be reviewed by administrators with location and emergency-response context.',
+    goals: ['Organize registered tricycles, driver information, reports, and monitoring statistics', 'Prototype passenger QR scanning and incident reporting interactions', 'Present location monitoring and appropriate police or ambulance response options']
+  },
+  'project-rebadulla': {
+    title: 'REBADULLA – Veterinary Clinic Information and Assistance',
+    description: 'A veterinary clinic website concept designed to help pet owners find health guidance, learn about common pet concerns, and locate nearby veterinary clinics through geographic information.',
+    goals: ['Present approachable veterinary services and pet-health information', 'Organize educational articles and common concern categories', 'Display veterinarian details and geotagged clinic locations']
+  },
+  'project-fitness': {
+    title: 'Fitness and Gym Management Website',
+    description: 'A fitness and workout website concept that organizes daily routines, exercise categories, coach guidance, and practical fitness recommendations for users maintaining a consistent routine.',
+    goals: ['Present clear daily workout plans and training categories', 'Provide coach guidance and instructional exercise context', 'Organize fitness tips and recommendations in an energetic, readable interface']
   }
 };
 
@@ -143,6 +164,21 @@ document.querySelectorAll('.project-details').forEach(button => {
 document.querySelector('.modal-close').addEventListener('click', () => projectModal.close());
 projectModal.addEventListener('click', event => {
   if (event.target === projectModal) projectModal.close();
+});
+
+const projectPreviewMarkup = {
+  'project-swiftguard': '<div class="project-preview-preview preview-swift"><span>SOS</span></div>',
+  'project-triligtas': '<div class="project-preview-preview preview-tri"><span>48<br><small>Tricycles</small></span><span>12<br><small>Reports</small></span><span>3<br><small>Emergencies</small></span><span>Live incident monitoring map</span></div>',
+  'project-rebadulla': '<div class="project-preview-preview preview-vet"><div><strong>Pet Health Guidance</strong><br><small>Clinic locations &amp; veterinary care</small></div><div>🐾</div></div>',
+  'project-fitness': '<div class="project-preview-preview preview-fitness"><span>Upper Body · 45 min</span><span>Cardio · 30 min</span><span>Today\'s Training Plan</span></div>'
+};
+
+const projectPreviewButtonHandler = document.querySelectorAll('.project-details');
+projectPreviewButtonHandler.forEach(button => {
+  button.addEventListener('click', () => {
+    if (!modalPreview) return;
+    modalPreview.innerHTML = projectPreviewMarkup[button.dataset.project] || '';
+  });
 });
 
 const form = document.querySelector('#contact-form');
