@@ -109,8 +109,8 @@ button { cursor: pointer; }
 
 .skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .skill-card { grid-column: auto; min-height: 220px; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); transition: transform .25s, box-shadow .25s, border-color .25s; }
-.skill-card:nth-child(4) { grid-column: 2 / span 2; }
-.skill-card:nth-child(5) { grid-column: 4 / span 2; }
+
+
 .skill-card:hover { transform: translateY(-5px); border-color: color-mix(in srgb, var(--accent) 35%, var(--border)); box-shadow: var(--shadow); }
 .skill-icon { width: 46px; height: 46px; display: grid; place-items: center; margin-bottom: 20px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); font-weight: 800; }
 .skill-icon svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
