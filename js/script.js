@@ -184,9 +184,11 @@ form.addEventListener('submit', event => {
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 
-const galleryModal = document.querySelector('#gallery-modal');
-const galleryModalImage = document.querySelector('#gallery-modal-image');
-const galleryModalCaption = document.querySelector('#gallery-modal-caption');
+const dengueDefenseAlbum = [
+  { src: 'assets/839967388_1777477573369615_7786647776550314871_n.jpg', caption: 'Dengue Watch Antique — Capstone Project Team Defense' },
+  { src: 'assets/744485888_27012656851745051_8476517818249120302_n.jpg', caption: 'Dengue Watch Antique — Project Presentation and Capstone Defense' },
+  { src: 'assets/7691d17c-737b-452f-96f4-90a68aade430 (1).jpg', caption: 'Dengue Watch Antique — Capstone Defense Completion' }
+];
 
 const educationalTourAlbum = [
   { src: 'assets/educational-tour-cover.jpg', caption: 'Cebu Educational Tour — BS Information Technology 4A' },
@@ -194,18 +196,26 @@ const educationalTourAlbum = [
   { src: 'assets/educational-tour-insights.jpg', caption: 'Personal reflection — learning beyond the classroom' }
 ];
 
+const galleryModal = document.querySelector('#gallery-modal');
+const galleryModalImage = document.querySelector('#gallery-modal-image');
+const galleryModalCaption = document.querySelector('#gallery-modal-caption');
+
 if (galleryModal) {
   let galleryIndex = 0;
+  let activeAlbum = educationalTourAlbum;
 
   const renderGalleryImage = () => {
-    const item = educationalTourAlbum[galleryIndex];
+    const item = activeAlbum[galleryIndex];
     galleryModalImage.src = item.src;
     galleryModalImage.alt = item.caption;
-    galleryModalCaption.textContent = `${galleryIndex + 1} / ${educationalTourAlbum.length} — ${item.caption}`;
+    galleryModalCaption.textContent = `${galleryIndex + 1} / ${activeAlbum.length} — ${item.caption}`;
   };
 
-  document.querySelectorAll('.gallery-item[data-gallery-album="educational-tour"]').forEach(item => {
+  document.querySelectorAll('.gallery-item').forEach(item => {
     item.addEventListener('click', () => {
+      activeAlbum = item.dataset.galleryAlbum === 'dengue-defense'
+        ? dengueDefenseAlbum
+        : educationalTourAlbum;
       galleryIndex = 0;
       renderGalleryImage();
       galleryModal.showModal();
@@ -213,11 +223,11 @@ if (galleryModal) {
   });
 
   document.querySelector('.gallery-modal-prev').addEventListener('click', () => {
-    galleryIndex = (galleryIndex - 1 + educationalTourAlbum.length) % educationalTourAlbum.length;
+    galleryIndex = (galleryIndex - 1 + activeAlbum.length) % activeAlbum.length;
     renderGalleryImage();
   });
   document.querySelector('.gallery-modal-next').addEventListener('click', () => {
-    galleryIndex = (galleryIndex + 1) % educationalTourAlbum.length;
+    galleryIndex = (galleryIndex + 1) % activeAlbum.length;
     renderGalleryImage();
   });
   document.querySelector('.gallery-modal-close').addEventListener('click', () => galleryModal.close());
