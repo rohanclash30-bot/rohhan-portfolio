@@ -188,18 +188,45 @@ const galleryModal = document.querySelector('#gallery-modal');
 const galleryModalImage = document.querySelector('#gallery-modal-image');
 const galleryModalCaption = document.querySelector('#gallery-modal-caption');
 
+const educationalTourAlbum = [
+  { src: 'assets/educational-tour-cover.jpg', caption: 'Cebu Educational Tour — BS Information Technology 4A' },
+  { src: 'assets/educational-tour-fizzbuzz.jpg', caption: 'Technology and public service — PAGASA Cebu, Mandaue Command Center, and Cebu City Hall' },
+  { src: 'assets/educational-tour-insights.jpg', caption: 'Personal reflection — learning beyond the classroom' }
+];
+
 if (galleryModal) {
-  document.querySelectorAll('.gallery-item').forEach(item => {
+  let galleryIndex = 0;
+
+  const renderGalleryImage = () => {
+    const item = educationalTourAlbum[galleryIndex];
+    galleryModalImage.src = item.src;
+    galleryModalImage.alt = item.caption;
+    galleryModalCaption.textContent = `${galleryIndex + 1} / ${educationalTourAlbum.length} — ${item.caption}`;
+  };
+
+  document.querySelectorAll('.gallery-item[data-gallery-album="educational-tour"]').forEach(item => {
     item.addEventListener('click', () => {
-      galleryModalImage.src = item.dataset.galleryImage;
-      galleryModalImage.alt = item.dataset.galleryCaption;
-      galleryModalCaption.textContent = item.dataset.galleryCaption;
+      galleryIndex = 0;
+      renderGalleryImage();
       galleryModal.showModal();
     });
   });
 
+  document.querySelector('.gallery-modal-prev').addEventListener('click', () => {
+    galleryIndex = (galleryIndex - 1 + educationalTourAlbum.length) % educationalTourAlbum.length;
+    renderGalleryImage();
+  });
+  document.querySelector('.gallery-modal-next').addEventListener('click', () => {
+    galleryIndex = (galleryIndex + 1) % educationalTourAlbum.length;
+    renderGalleryImage();
+  });
   document.querySelector('.gallery-modal-close').addEventListener('click', () => galleryModal.close());
   galleryModal.addEventListener('click', event => {
     if (event.target === galleryModal) galleryModal.close();
+  });
+  document.addEventListener('keydown', event => {
+    if (!galleryModal.open) return;
+    if (event.key === 'ArrowLeft') document.querySelector('.gallery-modal-prev').click();
+    if (event.key === 'ArrowRight') document.querySelector('.gallery-modal-next').click();
   });
 }

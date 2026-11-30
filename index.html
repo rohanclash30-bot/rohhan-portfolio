@@ -217,17 +217,9 @@
         </div>
 
         <div class="gallery-grid">
-          <button class="gallery-item reveal" type="button" data-gallery-image="assets/educational-tour-cover.jpg" data-gallery-caption="Cebu Educational Tour — BS Information Technology 4A">
-            <img src="assets/educational-tour-cover.jpg" alt="Cebu Educational Tour portfolio cover" width="1400" height="788" loading="lazy">
-            <span><small>01 / Tour Portfolio</small><strong>Educational Tour Overview</strong></span>
-          </button>
-          <button class="gallery-item reveal" type="button" data-gallery-image="assets/educational-tour-fizzbuzz.jpg" data-gallery-caption="Technology and public service — PAGASA Cebu, Mandaue Command Center, and Cebu City Hall">
-            <img src="assets/educational-tour-fizzbuzz.jpg" alt="Technology and public service gallery page" width="1000" height="563" loading="lazy">
-            <span><small>02 / Technology &amp; Service</small><strong>Industry &amp; Public Operations</strong></span>
-          </button>
-          <button class="gallery-item reveal" type="button" data-gallery-image="assets/educational-tour-insights.jpg" data-gallery-caption="Personal reflection — learning beyond the classroom">
-            <img src="assets/educational-tour-insights.jpg" alt="Personal reflection page from the Cebu Educational Tour portfolio" width="1000" height="563" loading="lazy">
-            <span><small>03 / Reflection</small><strong>Learning Beyond the Classroom</strong></span>
+          <button class="gallery-item reveal" type="button" data-gallery-album="educational-tour">
+            <img src="assets/educational-tour-cover.jpg" alt="Cebu Educational Tour portfolio album" width="1400" height="788" loading="lazy">
+            <span><small>Educational Tour · 2025</small><strong>View Tour Gallery</strong></span>
           </button>
         </div>
       </div>
@@ -350,8 +342,12 @@
   </dialog>
 
   <dialog class="gallery-modal" id="gallery-modal" aria-labelledby="gallery-modal-caption">
-    <button class="gallery-modal-close" type="button" aria-label="Close gallery image">&times;</button>
-    <img id="gallery-modal-image" src="" alt="">
+    <button class="gallery-modal-close" type="button" aria-label="Close gallery album">&times;</button>
+    <div class="gallery-modal-stage">
+      <button class="gallery-modal-nav gallery-modal-prev" type="button" aria-label="Previous image">&#8249;</button>
+      <img id="gallery-modal-image" src="" alt="">
+      <button class="gallery-modal-nav gallery-modal-next" type="button" aria-label="Next image">&#8250;</button>
+    </div>
     <p id="gallery-modal-caption"></p>
   </dialog>
 </body>
