@@ -98,6 +98,11 @@ const modalDescription = document.querySelector('#modal-description');
 const modalList = document.querySelector('#modal-list');
 
 const projectDetails = {
+  'project-tour': {
+    title: 'Cebu Educational Tour Portfolio',
+    description: 'A professional digital portfolio documenting a three-day educational tour covering creative media, enterprise technology, cybersecurity, broadcasting, weather monitoring, public service, and cultural preservation.',
+    goals: ['Document technical observations from each organization visited', 'Connect classroom IT concepts with real industry operations', 'Present key findings and personal reflections in a clear, professional format']
+  },
   'project-one': {
     title: 'Project Name Placeholder',
     description: 'Add a clear description of this project’s purpose, key features, and the role you played while building it.',
@@ -112,6 +117,11 @@ const projectDetails = {
     title: 'Project Name Placeholder',
     description: 'Use this detail view for a concise, honest explanation of the project and its development process.',
     goals: ['Add the tools used', 'Explain a technical challenge', 'List the result or takeaway']
+  },
+  'project-dengue': {
+    title: 'Dengue Watch Antique',
+    description: 'A system project developed to present dengue-related monitoring information through an organized, user-friendly walkthrough of the platform and its core features.',
+    goals: ['Demonstrate the system interface and primary user workflow', 'Explain how the platform organizes dengue monitoring information', 'Present the project clearly to academic evaluators and visitors']
   }
 };
 
