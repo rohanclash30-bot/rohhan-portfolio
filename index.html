@@ -39,7 +39,7 @@
         <a class="nav-link" href="#about">About</a>
         <a class="nav-link" href="#skills">Skills</a>
         <a class="nav-link" href="#projects">Projects</a>
-        <a class="nav-link" href="#tour">Tour</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
         <a class="nav-link" href="#education">Education</a>
         <a class="nav-link" href="#contact">Contact</a>
       </div>
@@ -197,50 +197,38 @@
       </div>
     </section>
 
-    <section class="tour section" id="tour" aria-labelledby="tour-title">
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
       <div class="container">
-        <div class="tour-heading reveal">
-          <p class="section-kicker">04 / Educational experience</p>
-          <h2 id="tour-title">Cebu Educational Tour</h2>
-          <p>December 10–12, 2025 · BS Information Technology 4A</p>
-        </div>
-
-        <div class="tour-feature reveal">
-          <div class="tour-cover">
-            <img src="assets/educational-tour-cover.jpg" alt="Cebu Educational Tour digital portfolio cover featuring the BSIT student group" width="1400" height="788" loading="lazy">
-          </div>
-          <div class="tour-summary">
-            <p class="tour-label">Learning highlights</p>
-            <h3>Connecting classroom concepts with real-world technology.</h3>
-            <p class="tour-description">The tour provided practical exposure to IT operations across creative media, enterprise systems, cybersecurity, broadcasting, weather monitoring, public service, and cultural preservation.</p>
-            <dl class="tour-stats">
-              <div><dt>3</dt><dd>Days of learning</dd></div>
-              <div><dt>ITE 101</dt><dd>Academic course</dd></div>
-              <div><dt>Cebu</dt><dd>Tour location</dd></div>
-            </dl>
-            <div class="tour-actions">
-              <a class="button button-primary" href="assets/Callejo-Educational-Tour-Portfolio.pdf" target="_blank" rel="noopener">View Full Portfolio</a>
-              <a class="button button-secondary" href="assets/Callejo-Educational-Tour-Portfolio.pdf" download>Download PDF</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="tour-insights-grid">
-          <article class="tour-insight reveal">
-            <img src="assets/educational-tour-fizzbuzz.jpg" alt="PAGASA Cebu educational tour photo gallery page" width="1000" height="563" loading="lazy">
-            <div><p class="tour-label">Technology &amp; public service</p><h3>From forecasting to operations</h3><p>Visits to PAGASA Cebu, Mandaue Command Center, and Cebu City Hall showed how technology supports safety, emergency coordination, and citizen services.</p></div>
-          </article>
-          <article class="tour-insight reveal">
-            <img src="assets/educational-tour-insights.jpg" alt="Reflection page from the Cebu Educational Tour portfolio" width="1000" height="563" loading="lazy">
-            <div><p class="tour-label">Personal reflection</p><h3>Learning beyond the classroom</h3><p>The experience connected IT concepts with creative industries, enterprise systems, cultural heritage, governance, and career opportunities.</p></div>
-          </article>
-        </div>
-
-        <div class="tour-organizations reveal" aria-label="Organizations and locations visited">
-          <p>Organizations &amp; destinations</p>
+        <div class="gallery-heading reveal">
           <div>
-            <span>Fizz Buzz Inc.</span><span>White Brick Creative</span><span>Worldtech</span><span>MyTV Cebu</span><span>PAGASA Cebu</span><span>Cebu I.T. Park</span>
+            <p class="section-kicker">04 / Educational Tour</p>
+            <h2 id="gallery-title">Gallery</h2>
           </div>
+          <p>December 10–12, 2025 · BS Information Technology 4A<br><span>Cebu, Philippines</span></p>
+        </div>
+
+        <div class="gallery-intro reveal">
+          <div>
+            <p class="tour-label">Learning experience</p>
+            <h3>Where technology meets real-world practice.</h3>
+          </div>
+          <p>The Cebu Educational Tour connected classroom learning with real operations across media, enterprise systems, cybersecurity, broadcasting, public service, and cultural preservation.</p>
+          <a class="button button-secondary" href="assets/Callejo-Educational-Tour-Portfolio.pdf" target="_blank" rel="noopener">Open Portfolio PDF</a>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button" data-gallery-image="assets/educational-tour-cover.jpg" data-gallery-caption="Cebu Educational Tour — BS Information Technology 4A">
+            <img src="assets/educational-tour-cover.jpg" alt="Cebu Educational Tour portfolio cover" width="1400" height="788" loading="lazy">
+            <span><small>01 / Tour Portfolio</small><strong>Educational Tour Overview</strong></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-gallery-image="assets/educational-tour-fizzbuzz.jpg" data-gallery-caption="Technology and public service — PAGASA Cebu, Mandaue Command Center, and Cebu City Hall">
+            <img src="assets/educational-tour-fizzbuzz.jpg" alt="Technology and public service gallery page" width="1000" height="563" loading="lazy">
+            <span><small>02 / Technology &amp; Service</small><strong>Industry &amp; Public Operations</strong></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-gallery-image="assets/educational-tour-insights.jpg" data-gallery-caption="Personal reflection — learning beyond the classroom">
+            <img src="assets/educational-tour-insights.jpg" alt="Personal reflection page from the Cebu Educational Tour portfolio" width="1000" height="563" loading="lazy">
+            <span><small>03 / Reflection</small><strong>Learning Beyond the Classroom</strong></span>
+          </button>
         </div>
       </div>
     </section>
@@ -336,7 +324,7 @@
         <p>IT Student &amp; Aspiring Developer</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#tour">Tour</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
       </nav>
       <div class="footer-social" aria-label="Social links">
         <span title="GitHub URL not yet added">GH</span>
@@ -359,6 +347,12 @@
       <ul id="modal-list"><li>Add the skills practiced during this project</li><li>Add the main challenge encountered</li><li>Add what you would improve next</li></ul>
       <p class="modal-note">Replace this placeholder with real project information before publishing.</p>
     </div>
+  </dialog>
+
+  <dialog class="gallery-modal" id="gallery-modal" aria-labelledby="gallery-modal-caption">
+    <button class="gallery-modal-close" type="button" aria-label="Close gallery image">&times;</button>
+    <img id="gallery-modal-image" src="" alt="">
+    <p id="gallery-modal-caption"></p>
   </dialog>
 </body>
 </html>

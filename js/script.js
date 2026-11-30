@@ -183,3 +183,23 @@ form.addEventListener('submit', event => {
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const galleryModal = document.querySelector('#gallery-modal');
+const galleryModalImage = document.querySelector('#gallery-modal-image');
+const galleryModalCaption = document.querySelector('#gallery-modal-caption');
+
+if (galleryModal) {
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    item.addEventListener('click', () => {
+      galleryModalImage.src = item.dataset.galleryImage;
+      galleryModalImage.alt = item.dataset.galleryCaption;
+      galleryModalCaption.textContent = item.dataset.galleryCaption;
+      galleryModal.showModal();
+    });
+  });
+
+  document.querySelector('.gallery-modal-close').addEventListener('click', () => galleryModal.close());
+  galleryModal.addEventListener('click', event => {
+    if (event.target === galleryModal) galleryModal.close();
+  });
+}
