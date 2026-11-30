@@ -276,3 +276,8 @@ if (galleryModal) {
     if (event.key === 'ArrowRight') document.querySelector('.gallery-modal-next').click();
   });
 }
+
+document.querySelector('.nav-backdrop')?.addEventListener('click', closeMenu);
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu();
+});
