@@ -218,3 +218,6 @@ button { cursor: pointer; }
   .tour-actions { display: grid; }
   .tour-actions .button { width: 100%; }
 }
+
+.project-empty { min-height: 220px; display: grid; place-items: center; border: 1px dashed var(--border); border-radius: var(--radius); background: var(--surface); }
+.project-empty p { margin: 0; padding: 24px; color: var(--text-soft); text-align: center; }
